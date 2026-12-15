@@ -179,23 +179,44 @@ html[lang="en"] .playstore-badge-btn img {
 }
 
 .logo {
-    font-size: 1.8rem;
+    font-size: 1.15rem;
     font-weight: bold;
     color: #000000;
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
+    line-height: 1.15;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-main {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--secondary-color);
+    letter-spacing: -0.2px;
+}
+
+.logo-sub {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary-color);
 }
 
 .logo img {
     height: 40px;
     width: auto;
+    flex-shrink: 0;
 }
 
 .nav-menu {
     display: flex;
     list-style: none;
-    gap: 2rem;
+    align-items: center;
+    gap: 1.5rem;
 }
 
 .nav-menu a {
@@ -291,9 +312,18 @@ html[lang="en"] .playstore-badge-btn img {
 }
 
 .hero-content h1 {
-    font-size: 3.5rem;
+    font-size: 2.85rem;
+    line-height: 1.18;
     margin-bottom: 1rem;
     animation: fadeInUp 0.8s ease;
+}
+
+.hero-title-brand {
+    display: block;
+    font-size: 0.78em;
+    color: var(--accent-color);
+    margin-top: 0.2rem;
+    font-weight: 700;
 }
 
 .hero-subtitle {
@@ -714,7 +744,7 @@ section h2 {
     }
 
     .hero-content h1 {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
     }
 
     .hero-subtitle {
@@ -791,7 +821,15 @@ section h2 {
 
 @media (max-width: 480px) {
     .logo {
-        font-size: 1.4rem;
+        font-size: 1rem;
+    }
+
+    .logo-main {
+        font-size: 0.92rem;
+    }
+
+    .logo-sub {
+        font-size: 0.78rem;
     }
 
     .nav-menu {
@@ -799,7 +837,7 @@ section h2 {
     }
 
     .hero-content h1 {
-        font-size: 2rem;
+        font-size: 1.85rem;
     }
 
     .hero-subtitle {

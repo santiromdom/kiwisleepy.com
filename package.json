@@ -1,7 +1,7 @@
 {
   "name": "kiwisleepy-website",
   "version": "1.0.0",
-  "description": "Sitio web profesional para kiwisleepy.com",
+  "description": "Sitio web oficial de Baby Sound Machine: KiwiSleepy (kiwisleepy.com)",
   "main": "index.html",
   "author": "Santiago Romero Dominguez",
   "license": "MIT",
@@ -9,7 +9,10 @@
     "serve": "python -m http.server 8000"
   },
   "keywords": [
+    "baby-sound-machine",
     "kiwisleepy",
+    "white-noise",
+    "baby-sleep",
     "landing-page",
     "responsive",
     "html",

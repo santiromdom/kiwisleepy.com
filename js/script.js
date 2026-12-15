@@ -162,10 +162,18 @@ function translatePage(lang) {
     if (translations[lang]) {
         if (translations[lang]['meta.title']) {
             document.title = translations[lang]['meta.title'];
+            const ogTitle = document.querySelector('meta[property="og:title"]');
+            if (ogTitle) ogTitle.setAttribute('content', translations[lang]['meta.title']);
+            const twTitle = document.querySelector('meta[name="twitter:title"]');
+            if (twTitle) twTitle.setAttribute('content', translations[lang]['meta.title']);
         }
         const metaDesc = document.querySelector('meta[name="description"]');
         if (metaDesc && translations[lang]['meta.description']) {
             metaDesc.setAttribute('content', translations[lang]['meta.description']);
+            const ogDesc = document.querySelector('meta[property="og:description"]');
+            if (ogDesc) ogDesc.setAttribute('content', translations[lang]['meta.description']);
+            const twDesc = document.querySelector('meta[name="twitter:description"]');
+            if (twDesc) twDesc.setAttribute('content', translations[lang]['meta.description']);
         }
     }
 
